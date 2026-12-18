@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="심층우편국 Android 게임의 기기 내 저장, 데이터 삭제 방법과 IruREMOTE 개인정보 문의처입니다.">
+  <meta name="description" content="심층우편국 Android 게임의 버전별 개인정보 처리, 선택형 보상 광고와 구매, 기록 삭제 및 문의 방법을 안내합니다.">
   <title>심층우편국 개인정보처리방침 · IruREMOTE</title>
   <style>
     :root { --paper: #fffdf6; --ink: #172f47; --muted: #526275; --link: #046561; --rule: #d9dfda; --panel: #e6f3ed; }
@@ -17,6 +17,9 @@
     h1 { margin: .5rem 0; font-size: clamp(1.55rem, 5vw, 2.25rem); }
     h2 { margin: 1.8rem 0 .45rem; font-size: 1.25rem; }
     p { margin: .4rem 0 .8rem; }
+    h3 { margin: 1.3rem 0 .35rem; font-size: 1.08rem; color: var(--link); }
+    nav { display: flex; flex-wrap: wrap; gap: .6rem 1.3rem; margin-top: .65rem; font-weight: 650; }
+    section { scroll-margin-top: 1rem; }
     .meta, footer { font-size: .92rem; color: var(--muted); }
     .summary { margin: 1.35rem 0; padding: 1rem 1.25rem; background: var(--panel); border-left: 4px solid var(--link); }
     a { color: var(--link); text-underline-offset: .2em; }
@@ -32,24 +35,41 @@
     <header>
       <p class="meta">IruREMOTE · Android</p>
       <h1>심층우편국 개인정보처리방침</h1>
-      <p class="meta">시행일 <time datetime="2026-12-18">2026년 12월 18일</time> · 0.1.0 버전 기준</p>
+      <p class="meta">게시일 <time datetime="2026-12-18">2026년 12월 18일</time> · 설치한 앱 버전에 따라 적용됩니다.</p>
+      <nav aria-label="버전별 안내"><a href="#v011">0.1.1 광고와 구매</a><a href="#v010">0.1.0 오프라인</a><a href="#delete">기록 삭제</a><a href="#contact">문의</a></nav>
     </header>
-    <p class="summary"><strong>심층우편국은 게임 기록을 기기 안에만 저장합니다.</strong> 게임을 플레이할 때 IruREMOTE가 이용자의 개인정보를 수집하거나 제3자에게 전송하지 않습니다.</p>
+    <p class="summary"><strong>굴착 기록과 편지 답장은 기기에 저장합니다.</strong> 0.1.1에서는 Google Play로 구매 내역을 확인하고, 원할 때만 보상형 광고를 볼 수 있습니다. 결제하거나 광고를 보지 않아도 게임을 끝까지 플레이할 수 있습니다.</p>
     <section>
       <h2>기기에 저장하는 정보</h2>
       <p>이어서 플레이할 수 있도록 굴착 거리, 우표와 강화 단계, 배달과 마을 복구 기록, 편지 답장 선택, 장착한 외형과 소리 설정을 앱 전용 저장공간에 보관합니다. 게임을 닫아 둔 동안의 진행을 계산할 때에는 마지막 저장 시각과 기기의 현재 시각을 사용합니다.</p>
       <p>편지 답장은 게임에서 제공하는 선택지로만 기록합니다. 실제 주소나 연락처에 접근하지 않으며 다른 이용자에게 편지를 보내지 않습니다.</p>
     </section>
-    <section>
-      <h2>외부 전송과 제3자 제공</h2>
+    <section id="v011">
+      <h2>0.1.1 · Google Play 구매와 선택형 보상 광고</h2>
+      <p class="meta">광고와 결제 기능을 포함한 Android 0.1.1 버전을 설치한 때부터 적용됩니다.</p>
+      <p>별도의 게임 계정이나 개발사 클라우드 저장 기능은 없습니다. 앱은 Google LLC가 제공하는 Google Play 결제와 Google AdMob 광고 서비스를 이용합니다. 이 과정에서 다음 정보가 처리됩니다.</p>
+      <h3>구매와 복원</h3>
+      <p>앱을 시작하거나 다시 열 때, 상품을 구매하거나 복원할 때 Google Play에 구매 상태를 확인합니다. Google Play는 거래와 환불을 처리하고 계정에 연결된 구매 기록을 관리합니다. 앱은 상품 ID, 구매 상태, 구매 토큰, 서명을 기기에서 확인한 뒤 보유 상품을 저장하고 Google Play에 지급 완료를 알립니다.</p>
+      <p>구매 토큰과 서명은 확인 과정에서만 사용하며 게임 저장 파일이나 개발사 서버에 보관하지 않습니다. 카드번호 등 결제 수단을 앱에서 직접 입력받지 않습니다. 개발자는 Google Play의 주문 관리 기능을 통해 결제 상태를 확인할 수 있습니다.</p>
+      <h3>광고와 개인정보 선택</h3>
+      <p>앱을 시작하면 Google의 동의 관리 도구가 해당 기기에서 필요한 개인정보 선택 절차를 확인합니다. 보상형 광고는 상점에서 이용자가 시청을 선택할 때만 요청합니다. 앱은 맞춤 광고와 Android 위치 권한을 이용한 위치 수집을 사용하지 않습니다.</p>
+      <p>광고 제공·측정, 분석, 부정 이용 방지를 위해 Google 광고 SDK가 IP 주소와 이를 바탕으로 추정한 대략적인 지역, 기기 및 계정 관련 식별자(광고 ID, 앱 세트 ID 등), 앱 실행·탭·동영상 시청 정보, 성능 및 오류 진단 정보를 수집하고 공유할 수 있습니다. Google은 광고 SDK가 수집한 정보를 전송할 때 암호화합니다.</p>
+      <p>광고 관련 선택은 게임의 <strong>배달부 수첩 → 개인정보처리방침 → 광고 개인정보 설정</strong>에서 확인할 수 있습니다. 기기와 지역에 따라 변경할 항목이 다릅니다. Android 설정에서 광고 ID를 삭제하거나 재설정할 수도 있습니다.</p>
+      <p>Google의 정보 처리 및 보관은 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=ko">앱 정보 사용 안내</a>와 <a href="https://policies.google.com/technologies/retention?hl=ko">Google의 보관 및 삭제 기준</a>에서 확인할 수 있습니다.</p>
+    </section>
+    <section id="v010">
+      <h2>0.1.0 · 오프라인 버전</h2>
+      <p class="meta">시행일 <time datetime="2026-12-18">2026년 12월 18일</time></p>
+      <p>0.1.0에서 게임을 플레이할 때 IruREMOTE가 이용자의 개인정보를 수집하거나 제3자에게 전송하지 않습니다.</p>
       <p>이 버전은 회원가입이나 로그인 없이 이용할 수 있습니다. 광고, 실제 결제, 외부 분석 서비스 및 클라우드 저장 기능을 사용하지 않습니다. 게임 기록은 개발사 서버나 다른 사업자에게 전송되지 않습니다.</p>
     </section>
-    <section>
+    <section id="delete">
       <h2>기록 보관과 삭제 방법</h2>
       <p>저장 기록은 앱 데이터를 지우거나 앱을 삭제할 때까지 기기에 남습니다. Android 설정에서 <strong>앱 → 심층우편국 → 저장공간 → 데이터 삭제</strong>를 선택하거나 앱을 제거하면 해당 기기의 기록을 지울 수 있습니다. 메뉴 이름은 기기마다 다를 수 있습니다.</p>
       <p>데이터를 지우면 게임이 처음부터 시작됩니다. IruREMOTE에는 저장 기록 사본이 없어 삭제한 진행 상황을 복구할 수 없습니다.</p>
+      <p>0.1.1에서 기기에 저장하는 보유 상품과 광고 보상 시간도 같은 방법으로 삭제됩니다. 기기에서 앱을 지워도 Google Play의 결제 기록은 삭제되지 않습니다. 같은 Play 계정으로 <strong>상점 → 혜택 → 전체 구매 복원</strong>을 선택하면 유효한 영구 상품을 다시 확인할 수 있습니다. 거래 내역은 <a href="https://support.google.com/googleplay/answer/2850369?hl=ko">Google Play 주문 내역</a>에서 확인하세요.</p>
     </section>
-    <section>
+    <section id="contact">
       <h2>개인정보 문의</h2>
       <p>이 방침에 대한 질문이나 개인정보 열람·정정·삭제 요청은 IruREMOTE의 <a href="mailto:kjm99d@officeview.co.kr">kjm99d@officeview.co.kr</a>로 보내 주세요. 비밀번호나 결제 정보 등 민감한 내용은 보내지 마세요.</p>
       <p>이용자가 직접 이메일로 문의하면 발신 주소와 작성한 내용은 문의를 확인하고 답변하는 데 사용합니다. 문의 처리가 끝나면 해당 정보를 삭제하며, 법령상 보관 의무가 있는 경우 해당 기간 동안만 보관합니다.</p>
